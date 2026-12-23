@@ -202,7 +202,7 @@ footer.foot a{color:var(--pencil)}
       <time datetime="2026-07-30">30 Jul 26</time>
       <div>
         <a href="#"><span class="dab" style="background:#7fa8c4"></span>A system that can&rsquo;t be subpoenaed</a>
-        <span class="entry-note">Four years of moving location history to the client, and what &ldquo;privacy by design&rdquo; means once it has to survive a launch review.</span>
+        <span class="entry-note">Draft in progress.</span>
       </div>
     </li>
     <li>
@@ -238,49 +238,36 @@ footer.foot a{color:var(--pencil)}
     <h2>A system that can&rsquo;t be subpoenaed</h2>
 
     <p class="has-note">
-      The cheapest way to protect a location history is to never have it leave the phone. That
-      sentence took four years to ship. Every solicitation surface in Maps &mdash; the prompts that
-      ask you to rate a place you just visited &mdash; used to work by asking a server what you had
-      done recently. The server knew, so the server could be compelled to say.
+      Draft in progress.
       <span class="margin-note">
         <svg class="arrow" viewBox="0 0 34 18" aria-hidden="true"><path d="M32 4 C 22 2, 10 6, 3 13" fill="none" stroke="#6f7b96" stroke-width="1.2" stroke-linecap="round" filter="url(#penwob)"/><path d="M3 13 l 7 -1 M3 13 l 1 -6" fill="none" stroke="#6f7b96" stroke-width="1.2" stroke-linecap="round"/></svg>
-        this is the whole argument, really
+        Draft in progress.
       </span>
     </p>
 
-    <h3>What we changed</h3>
+    <h3>Draft in progress</h3>
     <p>
-      The targeting model moved onto the device. The server stopped answering &ldquo;where has this
-      person been&rdquo; and started answering &ldquo;here are the places within a region, ranked.&rdquo;
-      The phone does the intersection locally and never reports the result back.
+      Draft in progress.
     </p>
 
     <ul class="ticks">
-      <li>Candidate places are fetched by coarse region, not by trajectory.</li>
-      <li>Matching happens client-side against on-device history.</li>
-      <li>Only the interaction is logged &mdash; never the reason it was shown.</li>
+      <li>Draft in progress.</li>
+      <li>Draft in progress.</li>
+      <li>Draft in progress.</li>
     </ul>
 
     <blockquote>
-      <p>A geofence warrant asks a company to turn over everyone who was near a place at a time.
-      You cannot comply with a question you have made yourself unable to answer.</p>
+      <p>Draft in progress.</p>
     </blockquote>
 
     <p>
-      The engineering is not the hard part. The hard part is that the metric you are judged on
-      &mdash; contributions solicited per user &mdash; gets worse for two quarters while the model
-      relearns on a smaller feature set. You need a director who will hold that line, and you need
-      to have written down, in advance, what you expected the dip to be.
+      Draft in progress.
     </p>
 
-    <pre><code>// on-device, never transmitted
-val nearby = server.candidatesForRegion(coarseCell)
-val visited = localHistory.intersect(nearby)   // stays here
-if (visited.isNotEmpty()) prompt(visited.best())</code></pre>
+    <pre><code>// Draft in progress.</code></pre>
 
     <p>
-      We shipped it. Contribution volume recovered in five months and the legal exposure went to
-      zero, which is a number that does not appear on any dashboard I was reviewed against.
+      Draft in progress.
     </p>
   </article>
 
